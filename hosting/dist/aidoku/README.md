@@ -11,7 +11,6 @@ Current packages:
 - VNDB v3 (permission-gated list editor and account lists): `https://raw.githubusercontent.com/hk-0nl/host/main/hosting/dist/aidoku/sources/multi.vndb-v3.aix`
 - Internet Archive v2 (discovery transport fix; device verification pending): `https://raw.githubusercontent.com/hk-0nl/host/main/hosting/dist/aidoku/sources/multi.internetarchive-v2.aix`
 - K Manga v4 (settings compatibility; account/device verification): `https://raw.githubusercontent.com/hk-0nl/host/main/hosting/dist/aidoku/sources/en.kmanga-v4.aix`
-- Anna's Archive v18 (session/cache candidate): `https://raw.githubusercontent.com/hk-0nl/host/main/hosting/dist/aidoku/sources/en.annasarchive-v18.aix`
 - Comix v54 (device verification): `https://raw.githubusercontent.com/hk-0nl/host/main/hosting/dist/aidoku/sources/en.comix-v54.aix`
 - Madokami v2: `https://raw.githubusercontent.com/hk-0nl/host/main/hosting/dist/aidoku/sources/en.madokami-v2.aix`
 - NovelUpdates v21: `https://raw.githubusercontent.com/hk-0nl/host/main/hosting/dist/aidoku/sources/en.novelupdates-v21.aix`
@@ -29,8 +28,6 @@ Current packages:
 - Kemono v6: `https://raw.githubusercontent.com/hk-0nl/host/main/hosting/dist/aidoku/sources/multi.kemono-v6.aix`
 - Newgrounds v20: `https://raw.githubusercontent.com/hk-0nl/host/main/hosting/dist/aidoku/sources/multi.newgrounds-v20.aix`
 - Danbooru v23: `https://raw.githubusercontent.com/hk-0nl/host/main/hosting/dist/aidoku/sources/multi.danbooru-v23.aix`
-
-Anna's Archive defaults to `annas-archive.gl`. Change the source settings to use `.li`, `.org`, `.se`, or a custom reachable mirror.
 
 BookWalker (Samples) v2 is a test release for official unencrypted manga previews.
 It provides Popular, New and Recently Updated Home sections, paged search,
@@ -142,17 +139,6 @@ tests pass. No custom app build is needed; minimum Aidoku version is 0.8.4.
 Comix v54 fixes secure API installer discovery used by listings and chapters.
 The direct title HTTP smoke, WASM tests, release build, and package checks pass;
 signed requests still require on-device confirmation. v53 is retained for rollback.
-Anna's Archive v18 makes verification callbacks idempotent: incomplete checks
-cannot overwrite a verified snapshot, repeated checks do not replace the browser,
-and verification does not discard result caches. Cache retention defaults to
-15 minutes, with Off/90 seconds/1 hour alternatives and a separate Clear Cached
-Results button that preserves cookies and does not trigger automatic refreshes.
-URL matching accepts equivalent encoding and omitted empty/default parameters,
-but rejects different queries/filters and stale search results on Home. Previous
-documents are ignored while a fresh navigation begins; a delayed completed page
-can be consumed on retry without another load. The v18 cache starts cold once;
-provider session lifetime, cold network speed and device behavior still require
-verification. v17, v16 and v6 remain available for rollback.
 
 OPDS Catalog v6 supports OPDS 1.x/2.x navigation, facets, ordered publication
 resources, an editable list of feed roots, bounded Combined browsing, optional

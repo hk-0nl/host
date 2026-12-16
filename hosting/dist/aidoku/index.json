@@ -2,19 +2,6 @@
   "name": "hk-0nl Aidoku",
   "sources": [
     {
-      "id": "en.annasarchive",
-      "name": "Anna's Archive",
-      "version": 18,
-      "iconURL": "icons/en.annasarchive-v5.png",
-      "downloadURL": "sources/en.annasarchive-v18.aix",
-      "languages": [
-        "en"
-      ],
-      "contentRating": 1,
-      "baseURL": "https://annas-archive.gl",
-      "minAppVersion": "0.8.3"
-    },
-    {
       "id": "en.madokami",
       "name": "Madokami",
       "version": 3,
