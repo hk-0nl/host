@@ -30,9 +30,9 @@
     {
       "id": "multi.mangafire",
       "name": "MangaFire",
-      "version": 19,
+      "version": 20,
       "iconURL": "icons/multi.mangafire-v17.png",
-      "downloadURL": "sources/multi.mangafire-v19.aix",
+      "downloadURL": "sources/multi.mangafire-v20.aix",
       "languages": [
         "en",
         "es",
@@ -44,7 +44,7 @@
       ],
       "contentRating": 1,
       "baseURL": "https://mangafire.to",
-      "minAppVersion": "0.7.1"
+      "minAppVersion": "0.9.0"
     },
     {
       "id": "en.novelupdates",
