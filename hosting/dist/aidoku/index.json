@@ -30,9 +30,9 @@
     {
       "id": "multi.mangafire",
       "name": "MangaFire",
-      "version": 23,
+      "version": 24,
       "iconURL": "icons/multi.mangafire-v17.png",
-      "downloadURL": "sources/multi.mangafire-v23.aix",
+      "downloadURL": "sources/multi.mangafire-v24.aix",
       "languages": [
         "en",
         "es",
