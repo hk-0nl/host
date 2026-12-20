@@ -389,10 +389,10 @@
     },
     {
       "id": "multi.itchio",
-      "name": "itch.io (Discovery)",
-      "version": 4,
+      "name": "itch.io",
+      "version": 7,
       "iconURL": "icons/multi.itchio-v1.png",
-      "downloadURL": "sources/multi.itchio-v4.aix",
+      "downloadURL": "sources/multi.itchio-v7.aix",
       "languages": [
         "multi"
       ],
