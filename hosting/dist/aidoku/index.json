@@ -338,9 +338,9 @@
     {
       "id": "multi.vndb",
       "name": "VNDB",
-      "version": 3,
+      "version": 7,
       "iconURL": "icons/multi.vndb-v1.png",
-      "downloadURL": "sources/multi.vndb-v3.aix",
+      "downloadURL": "sources/multi.vndb-v7.aix",
       "languages": [
         "multi"
       ],
