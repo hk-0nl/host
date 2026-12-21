@@ -17,14 +17,14 @@
     {
       "id": "en.comix",
       "name": "Comix",
-      "version": 58,
+      "version": 80,
       "iconURL": "icons/en.comix-v51.png",
-      "downloadURL": "sources/en.comix-v58.aix",
+      "downloadURL": "sources/en.comix-v80.aix",
       "languages": [
         "en"
       ],
       "contentRating": 1,
-      "baseURL": "https://comix.to",
+      "baseURL": "https://comix.ws",
       "minAppVersion": "0.8.4"
     },
     {
