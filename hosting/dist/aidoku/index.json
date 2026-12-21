@@ -101,9 +101,9 @@
     {
       "id": "multi.gelbooru",
       "name": "Gelbooru",
-      "version": 80,
+      "version": 81,
       "iconURL": "icons/multi.gelbooru-v1.png",
-      "downloadURL": "sources/multi.gelbooru-v80.aix",
+      "downloadURL": "sources/multi.gelbooru-v81.aix",
       "languages": [
         "multi"
       ],
