@@ -437,9 +437,9 @@
     {
       "id": "multi.pixiv",
       "name": "Pixiv",
-      "version": 21,
+      "version": 22,
       "iconURL": "icons/multi.pixiv-v1.png",
-      "downloadURL": "sources/multi.pixiv-v21.aix",
+      "downloadURL": "sources/multi.pixiv-v22.aix",
       "languages": [
         "ja",
         "en"
