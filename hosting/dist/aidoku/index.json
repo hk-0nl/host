@@ -490,9 +490,9 @@
     {
       "id": "multi.rule34",
       "name": "Rule34",
-      "version": 24,
+      "version": 25,
       "iconURL": "icons/multi.rule34-v3.png",
-      "downloadURL": "sources/multi.rule34-v24.aix",
+      "downloadURL": "sources/multi.rule34-v25.aix",
       "languages": [
         "multi"
       ],
