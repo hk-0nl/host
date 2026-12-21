@@ -299,9 +299,9 @@
     {
       "id": "multi.newgrounds",
       "name": "Newgrounds",
-      "version": 21,
+      "version": 22,
       "iconURL": "icons/multi.newgrounds-v1.png",
-      "downloadURL": "sources/multi.newgrounds-v21.aix",
+      "downloadURL": "sources/multi.newgrounds-v22.aix",
       "languages": [
         "multi"
       ],
