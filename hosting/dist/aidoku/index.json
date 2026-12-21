@@ -114,9 +114,9 @@
     {
       "id": "multi.danbooru",
       "name": "Danbooru",
-      "version": 33,
+      "version": 34,
       "iconURL": "icons/multi.danbooru-v1.png",
-      "downloadURL": "sources/multi.danbooru-v33.aix",
+      "downloadURL": "sources/multi.danbooru-v34.aix",
       "languages": [
         "All",
         "en",
