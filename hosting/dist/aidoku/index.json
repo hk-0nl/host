@@ -424,9 +424,9 @@
     {
       "id": "multi.e621",
       "name": "e621",
-      "version": 20,
+      "version": 21,
       "iconURL": "icons/multi.e621-v1.png",
-      "downloadURL": "sources/multi.e621-v20.aix",
+      "downloadURL": "sources/multi.e621-v21.aix",
       "languages": [
         "en"
       ],
