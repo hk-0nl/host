@@ -350,10 +350,10 @@
     },
     {
       "id": "ja.kadocomi",
-      "name": "Kadocomi (ComicWalker)",
-      "version": 4,
+      "name": "Kadocomi",
+      "version": 5,
       "iconURL": "icons/ja.kadocomi-v1.png",
-      "downloadURL": "sources/ja.kadocomi-v4.aix",
+      "downloadURL": "sources/ja.kadocomi-v5.aix",
       "languages": [
         "ja"
       ],
@@ -363,10 +363,10 @@
     },
     {
       "id": "en.bookwalker",
-      "name": "BookWalker (Samples)",
-      "version": 2,
+      "name": "BookWalker",
+      "version": 3,
       "iconURL": "icons/en.bookwalker-v1.png",
-      "downloadURL": "sources/en.bookwalker-v2.aix",
+      "downloadURL": "sources/en.bookwalker-v3.aix",
       "languages": [
         "en"
       ],
@@ -376,10 +376,10 @@
     },
     {
       "id": "ja.ebookjapan",
-      "name": "EbookJapan (Samples)",
-      "version": 1,
+      "name": "EbookJapan",
+      "version": 2,
       "iconURL": "icons/ja.ebookjapan-v1.png",
-      "downloadURL": "sources/ja.ebookjapan-v1.aix",
+      "downloadURL": "sources/ja.ebookjapan-v2.aix",
       "languages": [
         "ja"
       ],
@@ -476,10 +476,10 @@
     },
     {
       "id": "multi.coomer",
-      "name": "Coomer (Images & Links)",
-      "version": 5,
+      "name": "Coomer",
+      "version": 6,
       "iconURL": "icons/multi.coomer-v1.png",
-      "downloadURL": "sources/multi.coomer-v5.aix",
+      "downloadURL": "sources/multi.coomer-v6.aix",
       "languages": [
         "multi"
       ],
@@ -489,10 +489,10 @@
     },
     {
       "id": "multi.rule34",
-      "name": "Rule34 (API Key)",
-      "version": 19,
+      "name": "Rule34",
+      "version": 20,
       "iconURL": "icons/multi.rule34-v3.png",
-      "downloadURL": "sources/multi.rule34-v19.aix",
+      "downloadURL": "sources/multi.rule34-v20.aix",
       "languages": [
         "multi"
       ],
