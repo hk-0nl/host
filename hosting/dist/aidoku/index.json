@@ -234,9 +234,9 @@
     {
       "id": "en.scribblehub",
       "name": "Scribble Hub",
-      "version": 5,
+      "version": 10,
       "iconURL": "icons/en.scribblehub-v5.png",
-      "downloadURL": "sources/en.scribblehub-v5.aix",
+      "downloadURL": "sources/en.scribblehub-v10.aix",
       "languages": [
         "en"
       ],
