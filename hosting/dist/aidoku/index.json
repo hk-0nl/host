@@ -139,9 +139,9 @@
     {
       "id": "multi.ehentai",
       "name": "E-Hentai",
-      "version": 17,
+      "version": 18,
       "iconURL": "icons/multi.ehentai-v4.png",
-      "downloadURL": "sources/multi.ehentai-v17.aix",
+      "downloadURL": "sources/multi.ehentai-v18.aix",
       "languages": [
         "All",
         "ja",
