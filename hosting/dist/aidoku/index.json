@@ -503,9 +503,9 @@
     {
       "id": "multi.realbooru",
       "name": "Realbooru",
-      "version": 1,
+      "version": 2,
       "iconURL": "icons/multi.realbooru-v1.png",
-      "downloadURL": "sources/multi.realbooru-v1.aix",
+      "downloadURL": "sources/multi.realbooru-v2.aix",
       "languages": [
         "multi"
       ],
