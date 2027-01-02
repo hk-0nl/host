@@ -516,9 +516,9 @@
     {
       "id": "multi.pixivsketch",
       "name": "pixiv Sketch",
-      "version": 1,
+      "version": 2,
       "iconURL": "icons/multi.pixivsketch-v1.png",
-      "downloadURL": "sources/multi.pixivsketch-v1.aix",
+      "downloadURL": "sources/multi.pixivsketch-v2.aix",
       "languages": [
         "ja",
         "en"
