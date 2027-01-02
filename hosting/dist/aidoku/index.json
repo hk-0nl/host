@@ -540,6 +540,19 @@
       "contentRating": 2,
       "baseURL": "https://www.fanbox.cc",
       "minAppVersion": "0.9.0"
+    },
+    {
+      "id": "en.pocketbrowser",
+      "name": "Pocket Browser",
+      "version": 3,
+      "iconURL": "icons/en.pocketbrowser-v3.png",
+      "downloadURL": "sources/en.pocketbrowser-v3.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://duckduckgo.com",
+      "minAppVersion": "0.9.0"
     }
   ]
 }
