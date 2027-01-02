@@ -544,9 +544,9 @@
     {
       "id": "en.pocketbrowser",
       "name": "Pocket Browser",
-      "version": 3,
+      "version": 4,
       "iconURL": "icons/en.pocketbrowser-v3.png",
-      "downloadURL": "sources/en.pocketbrowser-v3.aix",
+      "downloadURL": "sources/en.pocketbrowser-v4.aix",
       "languages": [
         "en"
       ],
