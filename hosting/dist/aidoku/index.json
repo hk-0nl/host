@@ -526,6 +526,20 @@
       "contentRating": 2,
       "baseURL": "https://sketch.pixiv.net",
       "minAppVersion": "0.9.0"
+    },
+    {
+      "id": "multi.fanbox",
+      "name": "pixivFANBOX",
+      "version": 1,
+      "iconURL": "icons/multi.fanbox-v1.png",
+      "downloadURL": "sources/multi.fanbox-v1.aix",
+      "languages": [
+        "ja",
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://www.fanbox.cc",
+      "minAppVersion": "0.9.0"
     }
   ]
 }
