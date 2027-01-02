@@ -530,9 +530,9 @@
     {
       "id": "multi.fanbox",
       "name": "pixivFANBOX",
-      "version": 1,
+      "version": 2,
       "iconURL": "icons/multi.fanbox-v1.png",
-      "downloadURL": "sources/multi.fanbox-v1.aix",
+      "downloadURL": "sources/multi.fanbox-v2.aix",
       "languages": [
         "ja",
         "en"
